@@ -1717,6 +1717,8 @@ admission.
 
 | Key | Retired | Reason |
 | --- | --- | --- |
+| `OMI_LIST_PROJECTION_WRITER_ENABLED` | 2026-11-22 | SCA-3695 removed the disabled list projection writer in #26022. |
+| `OMI_LIST_VERSION_EPOCH` | 2026-11-22 | SCA-3695 removed the unused list version epoch in #26022. |
 | `clients_boundary_evidence` | 2026-11-22 | SCA-3689 retires the dormant macOS meeting boundary evidence producer. The server intake is retained for released builds. |
 | `DREAM_HUNT_BACKOFF_MODE` | 2026-11-22 | SCA-3686: Nov 17 retirement ruling; Nov 22 serving readback confirmed shadow defaults and no serving cohort. |
 | `DREAM_HUNT_BACKOFF_MODE_SERVE_PERCENT` | 2026-11-22 | SCA-3686: Nov 17 retirement ruling; Nov 22 serving readback confirmed shadow defaults and no serving cohort. |

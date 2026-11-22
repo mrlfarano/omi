@@ -924,6 +924,8 @@ ignore:
 
 
 retired:
+  - {"key":"OMI_LIST_PROJECTION_WRITER_ENABLED","aliases":[],"kind":"env","retired":"2026-11-22","reason":"SCA-3695 removed the disabled list projection writer in #26022."}
+  - {"key":"OMI_LIST_VERSION_EPOCH","aliases":[],"kind":"env","retired":"2026-11-22","reason":"SCA-3695 removed the unused list version epoch in #26022."}
   - {"key":"clients_boundary_evidence","aliases":[],"kind":"posthog","retired":"2026-11-22","reason":"SCA-3689 retires the dormant macOS meeting boundary evidence producer. The server intake is retained for released builds.","posthog":{"row":"delete"}}
   - {"key":"DREAM_HUNT_BACKOFF_MODE","aliases":[],"kind":"env","retired":"2026-11-22","reason":"SCA-3686: Nov 17 retirement ruling; Nov 22 serving readback confirmed shadow defaults and no serving cohort."}
   - {"key":"DREAM_HUNT_BACKOFF_MODE_SERVE_PERCENT","aliases":[],"kind":"env","retired":"2026-11-22","reason":"SCA-3686: Nov 17 retirement ruling; Nov 22 serving readback confirmed shadow defaults and no serving cohort."}
