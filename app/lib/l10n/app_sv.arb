@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Den här telefonen har mindre än 6 GB minne och använder därför Whisper base i stället för de större modellerna.",
     "onDeviceModelSwitchTitle": "Byta talmodell?",
     "onDeviceModelSwitchMessage": "Den nuvarande modellen tas bort från den här telefonen och {model} ({size}) laddas ner.",
-    "onDeviceModelSwitch": "Byt"
+    "onDeviceModelSwitch": "Byt",
+    "newOwnerOfferTitle": "Innan du går",
+    "newOwnerOfferSubtitle": "Få ditt första år med Omi Pro till ett engångspris för nya ägare.",
+    "newOwnerOfferPeriod": "första året",
+    "newOwnerOfferThen": "Sedan {regular}/år. Avsluta när som helst.",
+    "newOwnerOfferEnds": "Erbjudandet slutar {date}",
+    "newOwnerOfferCta": "Ta erbjudandet",
+    "newOwnerOfferFinePrint": "{price} dras i dag. Förnyas till {regular}/år om du inte avslutar under Inställningar > Plan och användning.",
+    "newOwnerOfferLastDayTitle": "Sista dagen för ditt pris för nya ägare",
+    "newOwnerOfferRowMinutesMeta": "Första året med Pro för {price} fram till {date}",
+    "newOwnerOfferLastDayMeta": "Erbjudandet på {price} för första året med Pro slutar {date}"
 }

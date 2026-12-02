@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "このスマートフォンのメモリは6 GB未満のため、大きなモデルの代わりにWhisper baseを使用します。",
     "onDeviceModelSwitchTitle": "音声モデルを切り替えますか？",
     "onDeviceModelSwitchMessage": "現在のモデルはこのスマートフォンから削除され、{model}（{size}）がダウンロードされます。",
-    "onDeviceModelSwitch": "切り替える"
+    "onDeviceModelSwitch": "切り替える",
+    "newOwnerOfferTitle": "お見逃しなく",
+    "newOwnerOfferSubtitle": "新規オーナー限定・1回限りの価格で、Omi Proの初年度を始めましょう。",
+    "newOwnerOfferPeriod": "初年度",
+    "newOwnerOfferThen": "その後は{regular}/年。いつでもキャンセルできます。",
+    "newOwnerOfferEnds": "オファーは{date}まで",
+    "newOwnerOfferCta": "オファーを受け取る",
+    "newOwnerOfferFinePrint": "本日{price}が請求されます。「設定 > プランと使用状況」でキャンセルしない限り、{regular}/年で自動更新されます。",
+    "newOwnerOfferLastDayTitle": "新規オーナー価格の最終日",
+    "newOwnerOfferRowMinutesMeta": "Proの初年度が{price}（{date}まで）",
+    "newOwnerOfferLastDayMeta": "Proの初年度{price}の特典は{date}で終了"
 }

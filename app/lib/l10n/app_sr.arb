@@ -12491,5 +12491,15 @@
     "onDeviceModelLowMemory": "Овај телефон има мање од 6 GB меморије, па користи Whisper base уместо већих модела.",
     "onDeviceModelSwitchTitle": "Променити модел за препознавање говора?",
     "onDeviceModelSwitchMessage": "Тренутни модел ће бити обрисан са овог телефона, а {model} ({size}) ће бити преузет.",
-    "onDeviceModelSwitch": "Промени"
+    "onDeviceModelSwitch": "Промени",
+    "newOwnerOfferTitle": "Пре него што одете",
+    "newOwnerOfferSubtitle": "Узмите прву годину Omi Pro по једнократној цени за нове власнике.",
+    "newOwnerOfferPeriod": "за прву годину",
+    "newOwnerOfferThen": "Затим {regular}/година. Откажите било када.",
+    "newOwnerOfferEnds": "Понуда истиче {date}",
+    "newOwnerOfferCta": "Искористите понуду",
+    "newOwnerOfferFinePrint": "Данас се наплаћује {price}. Обнавља се по цени од {regular}/година, осим ако не откажете у „Подешавања > План и употреба“.",
+    "newOwnerOfferLastDayTitle": "Последњи дан цене за нове власнике",
+    "newOwnerOfferRowMinutesMeta": "Прва година Pro за {price} до {date}",
+    "newOwnerOfferLastDayMeta": "Цена од {price} за прву годину Pro истиче {date}"
 }

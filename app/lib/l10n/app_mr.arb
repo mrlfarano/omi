@@ -12491,5 +12491,15 @@
     "onDeviceModelLowMemory": "या फोनमध्ये ६ GB पेक्षा कमी मेमरी आहे, त्यामुळे मोठ्या मॉडेलऐवजी Whisper base वापरले जाते.",
     "onDeviceModelSwitchTitle": "भाषण मॉडेल बदलायचे?",
     "onDeviceModelSwitchMessage": "सध्याचे मॉडेल या फोनवरून हटवले जाईल आणि {model} ({size}) डाउनलोड होईल.",
-    "onDeviceModelSwitch": "बदला"
+    "onDeviceModelSwitch": "बदला",
+    "newOwnerOfferTitle": "जाण्यापूर्वी",
+    "newOwnerOfferSubtitle": "नवीन मालकांसाठी एकदाच मिळणाऱ्या किमतीत Omi Pro चे पहिले वर्ष मिळवा.",
+    "newOwnerOfferPeriod": "पहिल्या वर्षासाठी",
+    "newOwnerOfferThen": "नंतर {regular}/वर्ष. कधीही रद्द करा.",
+    "newOwnerOfferEnds": "ऑफर {date} रोजी संपेल",
+    "newOwnerOfferCta": "ऑफर घ्या",
+    "newOwnerOfferFinePrint": "आज {price} आकारले जातील. सेटिंग्ज > योजना आणि वापर मध्ये रद्द न केल्यास {regular}/वर्ष दराने नूतनीकरण होईल.",
+    "newOwnerOfferLastDayTitle": "नवीन मालक किमतीचा शेवटचा दिवस",
+    "newOwnerOfferRowMinutesMeta": "Pro चे पहिले वर्ष {price} मध्ये, {date} पर्यंत",
+    "newOwnerOfferLastDayMeta": "{price} मध्ये Pro चे पहिले वर्ष ही ऑफर {date} रोजी संपेल"
 }

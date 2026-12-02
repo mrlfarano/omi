@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Selles telefonis on vähem kui 6 GB mälu, seega kasutab see suuremate mudelite asemel Whisper base’i.",
     "onDeviceModelSwitchTitle": "Kas vahetada kõnemudelit?",
     "onDeviceModelSwitchMessage": "Praegune mudel kustutatakse sellest telefonist ja alla laaditakse {model} ({size}).",
-    "onDeviceModelSwitch": "Vaheta"
+    "onDeviceModelSwitch": "Vaheta",
+    "newOwnerOfferTitle": "Enne kui lähed",
+    "newOwnerOfferSubtitle": "Saa Omi Pro esimene aasta ühekordse hinnaga, mis kehtib ainult uutele omanikele.",
+    "newOwnerOfferPeriod": "esimese aasta eest",
+    "newOwnerOfferThen": "Seejärel {regular}/aasta. Tühista igal ajal.",
+    "newOwnerOfferEnds": "Pakkumine lõpeb {date}",
+    "newOwnerOfferCta": "Võta pakkumine",
+    "newOwnerOfferFinePrint": "Täna võetakse tasu {price}. Uueneb hinnaga {regular}/aasta, kui sa ei tühista: Seaded > Plaan ja kasutus.",
+    "newOwnerOfferLastDayTitle": "Uue omaniku hinna viimane päev",
+    "newOwnerOfferRowMinutesMeta": "Pro esimene aasta {price} eest kuni {date}",
+    "newOwnerOfferLastDayMeta": "Pro esimese aasta hind {price} kehtib kuni {date}"
 }

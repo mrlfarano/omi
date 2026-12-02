@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Puhelimessa on alle 6 Gt muistia, joten se käyttää Whisper base -mallia suurempien mallien sijaan.",
     "onDeviceModelSwitchTitle": "Vaihdetaanko puhemalli?",
     "onDeviceModelSwitchMessage": "Nykyinen malli poistetaan tästä puhelimesta, ja {model} ({size}) ladataan tilalle.",
-    "onDeviceModelSwitch": "Vaihda"
+    "onDeviceModelSwitch": "Vaihda",
+    "newOwnerOfferTitle": "Ennen kuin lähdet",
+    "newOwnerOfferSubtitle": "Hanki Omi Pron ensimmäinen vuosi kertaluonteiseen hintaan uusille omistajille.",
+    "newOwnerOfferPeriod": "ensimmäiseltä vuodelta",
+    "newOwnerOfferThen": "Sen jälkeen {regular}/vuosi. Peruuta milloin tahansa.",
+    "newOwnerOfferEnds": "Tarjous päättyy {date}",
+    "newOwnerOfferCta": "Lunasta tarjous",
+    "newOwnerOfferFinePrint": "Tänään veloitetaan {price}. Uusiutuu hintaan {regular}/vuosi, ellet peru kohdassa Asetukset > Paketti ja käyttö.",
+    "newOwnerOfferLastDayTitle": "Uuden omistajan hinnan viimeinen päivä",
+    "newOwnerOfferRowMinutesMeta": "Pron ensimmäinen vuosi hintaan {price} {date} asti",
+    "newOwnerOfferLastDayMeta": "Pron ensimmäisen vuoden hinta {price} päättyy {date}"
 }

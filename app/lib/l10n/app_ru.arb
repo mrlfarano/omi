@@ -5020,5 +5020,15 @@
     "onDeviceModelLowMemory": "На этом телефоне меньше 6 ГБ памяти, поэтому используется Whisper base вместо более крупных моделей.",
     "onDeviceModelSwitchTitle": "Сменить модель распознавания речи?",
     "onDeviceModelSwitchMessage": "Текущая модель будет удалена с этого телефона, а {model} ({size}) будет загружена.",
-    "onDeviceModelSwitch": "Сменить"
+    "onDeviceModelSwitch": "Сменить",
+    "newOwnerOfferTitle": "Прежде чем уйти",
+    "newOwnerOfferSubtitle": "Получите первый год Omi Pro по разовой цене для новых владельцев.",
+    "newOwnerOfferPeriod": "за первый год",
+    "newOwnerOfferThen": "Затем {regular}/год. Отмена в любой момент.",
+    "newOwnerOfferEnds": "Предложение заканчивается {date}",
+    "newOwnerOfferCta": "Получить предложение",
+    "newOwnerOfferFinePrint": "Сегодня списывается {price}. Подписка продлевается по цене {regular}/год, если вы не отмените её в «Настройки > Тариф и использование».",
+    "newOwnerOfferLastDayTitle": "Последний день цены для новых владельцев",
+    "newOwnerOfferRowMinutesMeta": "Первый год Pro за {price} до {date}",
+    "newOwnerOfferLastDayMeta": "Предложение {price} за первый год Pro заканчивается {date}"
 }

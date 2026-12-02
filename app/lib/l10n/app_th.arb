@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "โทรศัพท์เครื่องนี้มีหน่วยความจำน้อยกว่า 6 GB จึงใช้ Whisper base แทนโมเดลขนาดใหญ่",
     "onDeviceModelSwitchTitle": "เปลี่ยนโมเดลเสียงพูดไหม",
     "onDeviceModelSwitchMessage": "โมเดลปัจจุบันจะถูกลบออกจากโทรศัพท์เครื่องนี้ แล้วดาวน์โหลด {model} ({size})",
-    "onDeviceModelSwitch": "เปลี่ยน"
+    "onDeviceModelSwitch": "เปลี่ยน",
+    "newOwnerOfferTitle": "ก่อนจะไป",
+    "newOwnerOfferSubtitle": "รับ Omi Pro ปีแรกในราคาพิเศษสำหรับเจ้าของใหม่ ครั้งเดียวเท่านั้น",
+    "newOwnerOfferPeriod": "สำหรับปีแรก",
+    "newOwnerOfferThen": "จากนั้น {regular}/ปี ยกเลิกได้ทุกเมื่อ",
+    "newOwnerOfferEnds": "ข้อเสนอสิ้นสุด {date}",
+    "newOwnerOfferCta": "รับข้อเสนอ",
+    "newOwnerOfferFinePrint": "เรียกเก็บ {price} วันนี้ ต่ออายุที่ {regular}/ปี เว้นแต่คุณยกเลิกที่ การตั้งค่า > แผนและการใช้งาน",
+    "newOwnerOfferLastDayTitle": "วันสุดท้ายของราคาเจ้าของใหม่",
+    "newOwnerOfferRowMinutesMeta": "Pro ปีแรกในราคา {price} ถึง {date}",
+    "newOwnerOfferLastDayMeta": "ราคา {price} สำหรับ Pro ปีแรกสิ้นสุด {date}"
 }

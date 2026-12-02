@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Šajā tālrunī ir mazāk nekā 6 GB atmiņas, tāpēc lielāko modeļu vietā tiek izmantots Whisper base.",
     "onDeviceModelSwitchTitle": "Pārslēgt runas modeli?",
     "onDeviceModelSwitchMessage": "Pašreizējais modelis tiks dzēsts no šī tālruņa, un tiks lejupielādēts {model} ({size}).",
-    "onDeviceModelSwitch": "Pārslēgt"
+    "onDeviceModelSwitch": "Pārslēgt",
+    "newOwnerOfferTitle": "Pirms dodaties prom",
+    "newOwnerOfferSubtitle": "Saņemiet Omi Pro pirmo gadu par vienreizēju cenu jaunajiem īpašniekiem.",
+    "newOwnerOfferPeriod": "pirmajā gadā",
+    "newOwnerOfferThen": "Pēc tam {regular}/gadā. Atcelt jebkurā laikā.",
+    "newOwnerOfferEnds": "Piedāvājums beidzas {date}",
+    "newOwnerOfferCta": "Izmantot piedāvājumu",
+    "newOwnerOfferFinePrint": "Šodien tiek iekasēts maksājums {price}. Atjaunojas par {regular}/gadā, ja vien neatcelsiet sadaļā “Iestatījumi > Plāns un lietojums”.",
+    "newOwnerOfferLastDayTitle": "Jauno īpašnieku cenas pēdējā diena",
+    "newOwnerOfferRowMinutesMeta": "Pro pirmais gads par {price} līdz {date}",
+    "newOwnerOfferLastDayMeta": "Pro pirmā gada cena {price} ir spēkā līdz {date}"
 }

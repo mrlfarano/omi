@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Tento telefón má menej ako 6 GB pamäte, preto používa Whisper base namiesto väčších modelov.",
     "onDeviceModelSwitchTitle": "Prepnúť rečový model?",
     "onDeviceModelSwitchMessage": "Aktuálny model sa z tohto telefónu odstráni a stiahne sa {model} ({size}).",
-    "onDeviceModelSwitch": "Prepnúť"
+    "onDeviceModelSwitch": "Prepnúť",
+    "newOwnerOfferTitle": "Skôr než odídete",
+    "newOwnerOfferSubtitle": "Získajte prvý rok Omi Pro za jednorazovú cenu pre nových majiteľov.",
+    "newOwnerOfferPeriod": "za prvý rok",
+    "newOwnerOfferThen": "Potom {regular}/rok. Zrušte kedykoľvek.",
+    "newOwnerOfferEnds": "Ponuka končí {date}",
+    "newOwnerOfferCta": "Využiť ponuku",
+    "newOwnerOfferFinePrint": "Dnes sa strhne {price}. Predplatné sa obnoví za {regular}/rok, ak ho nezrušíte v „Nastavenia > Plán a využitie“.",
+    "newOwnerOfferLastDayTitle": "Posledný deň ceny pre nových majiteľov",
+    "newOwnerOfferRowMinutesMeta": "Prvý rok Pro za {price} do {date}",
+    "newOwnerOfferLastDayMeta": "Cena {price} za prvý rok Pro končí {date}"
 }

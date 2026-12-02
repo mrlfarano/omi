@@ -12491,5 +12491,15 @@
     "onDeviceModelLowMemory": "У гэтым тэлефоне менш за 6 ГБ памяці, таму ён выкарыстоўвае Whisper base замест большых мадэляў.",
     "onDeviceModelSwitchTitle": "Пераключыць мадэль распазнавання маўлення?",
     "onDeviceModelSwitchMessage": "Бягучая мадэль будзе выдалена з гэтага тэлефона, а {model} ({size}) будзе спампавана.",
-    "onDeviceModelSwitch": "Пераключыць"
+    "onDeviceModelSwitch": "Пераключыць",
+    "newOwnerOfferTitle": "Перш чым пайсці",
+    "newOwnerOfferSubtitle": "Атрымайце першы год Omi Pro па разовай цане для новых уладальнікаў.",
+    "newOwnerOfferPeriod": "за першы год",
+    "newOwnerOfferThen": "Потым {regular}/год. Адмяняйце ў любы час.",
+    "newOwnerOfferEnds": "Прапанова заканчваецца {date}",
+    "newOwnerOfferCta": "Атрымаць прапанову",
+    "newOwnerOfferFinePrint": "Сёння спісваецца {price}. Падпіска падаўжаецца па {regular}/год, калі вы не адменіце яе ў «Параметры > План і выкарыстанне».",
+    "newOwnerOfferLastDayTitle": "Апошні дзень цаны для новых уладальнікаў",
+    "newOwnerOfferRowMinutesMeta": "Першы год Pro за {price} да {date}",
+    "newOwnerOfferLastDayMeta": "Прапанова {price} за першы год Pro заканчваецца {date}"
 }

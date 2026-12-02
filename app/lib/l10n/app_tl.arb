@@ -12491,5 +12491,15 @@
     "onDeviceModelLowMemory": "Mas mababa sa 6 GB ang memorya ng teleponong ito, kaya Whisper base ang ginagamit nito sa halip na mas malalaking modelo.",
     "onDeviceModelSwitchTitle": "Palitan ang modelo ng speech?",
     "onDeviceModelSwitchMessage": "Mabubura sa teleponong ito ang kasalukuyang modelo, at ida-download ang {model} ({size}).",
-    "onDeviceModelSwitch": "Palitan"
+    "onDeviceModelSwitch": "Palitan",
+    "newOwnerOfferTitle": "Bago ka umalis",
+    "newOwnerOfferSubtitle": "Kunin ang unang taon ng Omi Pro sa minsanang presyo para sa mga bagong may-ari.",
+    "newOwnerOfferPeriod": "para sa unang taon",
+    "newOwnerOfferThen": "Pagkatapos ay {regular}/taon. Kanselahin anumang oras.",
+    "newOwnerOfferEnds": "Magtatapos ang alok sa {date}",
+    "newOwnerOfferCta": "Kunin ang alok",
+    "newOwnerOfferFinePrint": "Sisingilin ang {price} ngayon. Magre-renew sa {regular}/taon maliban kung magkansela ka sa Mga Setting > Plan & Paggamit.",
+    "newOwnerOfferLastDayTitle": "Huling araw ng presyo para sa bagong may-ari",
+    "newOwnerOfferRowMinutesMeta": "Unang taon ng Pro sa {price} hanggang {date}",
+    "newOwnerOfferLastDayMeta": "Ang {price} para sa unang taon ng Pro ay magtatapos sa {date}"
 }

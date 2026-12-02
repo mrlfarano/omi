@@ -12491,5 +12491,15 @@
     "onDeviceModelLowMemory": "במכשיר הזה יש פחות מ־6 GB זיכרון, לכן הוא משתמש ב־Whisper base במקום במודלים הגדולים יותר.",
     "onDeviceModelSwitchTitle": "להחליף מודל דיבור?",
     "onDeviceModelSwitchMessage": "המודל הנוכחי יימחק מהמכשיר הזה, ו־{model} ({size}) יורד למכשיר.",
-    "onDeviceModelSwitch": "החלפה"
+    "onDeviceModelSwitch": "החלפה",
+    "newOwnerOfferTitle": "רגע לפני שהולכים",
+    "newOwnerOfferSubtitle": "קבלו את השנה הראשונה של Omi Pro במחיר חד־פעמי לבעלים חדשים.",
+    "newOwnerOfferPeriod": "לשנה הראשונה",
+    "newOwnerOfferThen": "לאחר מכן {regular}/שנה. ניתן לבטל בכל עת.",
+    "newOwnerOfferEnds": "המבצע מסתיים ב־{date}",
+    "newOwnerOfferCta": "למימוש המבצע",
+    "newOwnerOfferFinePrint": "היום יחויבו {price}. המינוי מתחדש ב־{regular}/שנה, אלא אם תבטלו דרך הגדרות, ואז תוכנית ושימוש.",
+    "newOwnerOfferLastDayTitle": "יום אחרון למחיר לבעלים חדשים",
+    "newOwnerOfferRowMinutesMeta": "השנה הראשונה של Pro ב־{price} עד {date}",
+    "newOwnerOfferLastDayMeta": "המחיר {price} לשנה הראשונה של Pro בתוקף עד {date}"
 }

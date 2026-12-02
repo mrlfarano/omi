@@ -5020,5 +5020,15 @@
     "onDeviceModelLowMemory": "Memori ponsel ini kurang dari 6 GB, jadi ponsel ini menggunakan Whisper base sebagai pengganti model yang lebih besar.",
     "onDeviceModelSwitchTitle": "Ganti model suara?",
     "onDeviceModelSwitchMessage": "Model saat ini akan dihapus dari ponsel ini, lalu {model} ({size}) akan diunduh.",
-    "onDeviceModelSwitch": "Ganti"
+    "onDeviceModelSwitch": "Ganti",
+    "newOwnerOfferTitle": "Sebelum kamu pergi",
+    "newOwnerOfferSubtitle": "Dapatkan tahun pertama Omi Pro dengan harga khusus pemilik baru, hanya sekali.",
+    "newOwnerOfferPeriod": "untuk tahun pertama",
+    "newOwnerOfferThen": "Lalu {regular}/tahun. Batalkan kapan saja.",
+    "newOwnerOfferEnds": "Penawaran berakhir {date}",
+    "newOwnerOfferCta": "Ambil penawaran",
+    "newOwnerOfferFinePrint": "{price} ditagih hari ini. Diperpanjang dengan {regular}/tahun kecuali kamu batalkan di Pengaturan > Paket & Penggunaan.",
+    "newOwnerOfferLastDayTitle": "Hari terakhir harga pemilik baru",
+    "newOwnerOfferRowMinutesMeta": "Tahun pertama Pro seharga {price} sampai {date}",
+    "newOwnerOfferLastDayMeta": "Harga {price} untuk tahun pertama Pro berakhir {date}"
 }

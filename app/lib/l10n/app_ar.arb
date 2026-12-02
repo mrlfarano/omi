@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "تقل ذاكرة هذا الهاتف عن 6 جيجابايت، لذا يستخدم Whisper base بدلًا من النماذج الأكبر.",
     "onDeviceModelSwitchTitle": "تبديل نموذج التعرّف على الكلام؟",
     "onDeviceModelSwitchMessage": "سيُحذف النموذج الحالي من هذا الهاتف، وسيتم تنزيل {model} ({size}).",
-    "onDeviceModelSwitch": "تبديل"
+    "onDeviceModelSwitch": "تبديل",
+    "newOwnerOfferTitle": "قبل أن تغادر",
+    "newOwnerOfferSubtitle": "احصل على سنتك الأولى من Omi Pro بسعر خاص للمالكين الجدد، لمرة واحدة فقط.",
+    "newOwnerOfferPeriod": "للسنة الأولى",
+    "newOwnerOfferThen": "ثم {regular}/سنة. يمكنك الإلغاء في أي وقت.",
+    "newOwnerOfferEnds": "ينتهي العرض في {date}",
+    "newOwnerOfferCta": "احصل على العرض",
+    "newOwnerOfferFinePrint": "يُخصم {price} اليوم. يتجدد الاشتراك بسعر {regular}/سنة ما لم تلغِه من الإعدادات، ثم الخطة والاستخدام.",
+    "newOwnerOfferLastDayTitle": "آخر يوم لسعر المالكين الجدد",
+    "newOwnerOfferRowMinutesMeta": "السنة الأولى من Pro بسعر {price} حتى {date}",
+    "newOwnerOfferLastDayMeta": "عرض السنة الأولى من Pro بسعر {price} ينتهي في {date}"
 }

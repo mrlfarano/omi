@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Aquest telèfon té menys de 6 GB de memòria, per això fa servir Whisper base en lloc dels models més grans.",
     "onDeviceModelSwitchTitle": "Vols canviar el model de reconeixement de veu?",
     "onDeviceModelSwitchMessage": "S'eliminarà el model actual d'aquest telèfon i es baixarà {model} ({size}).",
-    "onDeviceModelSwitch": "Canvia"
+    "onDeviceModelSwitch": "Canvia",
+    "newOwnerOfferTitle": "Abans que te'n vagis",
+    "newOwnerOfferSubtitle": "Aconsegueix el primer any d'Omi Pro a un preu exclusiu per a nous propietaris, només aquesta vegada.",
+    "newOwnerOfferPeriod": "el primer any",
+    "newOwnerOfferThen": "Després, {regular}/any. Cancel·la quan vulguis.",
+    "newOwnerOfferEnds": "L'oferta acaba el {date}",
+    "newOwnerOfferCta": "Aprofita l'oferta",
+    "newOwnerOfferFinePrint": "Avui es cobra {price}. Es renova a {regular}/any si no el cancel·les a Configuració > Pla i ús.",
+    "newOwnerOfferLastDayTitle": "Últim dia del preu per a nous propietaris",
+    "newOwnerOfferRowMinutesMeta": "El primer any de Pro per {price} fins al {date}",
+    "newOwnerOfferLastDayMeta": "L'oferta de {price} pel primer any de Pro acaba el {date}"
 }

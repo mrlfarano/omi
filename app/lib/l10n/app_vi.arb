@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Điện thoại này có dưới 6 GB bộ nhớ nên dùng Whisper base thay cho các mô hình lớn hơn.",
     "onDeviceModelSwitchTitle": "Chuyển mô hình nhận dạng giọng nói?",
     "onDeviceModelSwitchMessage": "Mô hình hiện tại sẽ bị xóa khỏi điện thoại này và {model} ({size}) sẽ được tải xuống.",
-    "onDeviceModelSwitch": "Chuyển"
+    "onDeviceModelSwitch": "Chuyển",
+    "newOwnerOfferTitle": "Trước khi bạn đi",
+    "newOwnerOfferSubtitle": "Nhận năm đầu tiên của Omi Pro với giá dành riêng cho chủ sở hữu mới, chỉ một lần.",
+    "newOwnerOfferPeriod": "cho năm đầu tiên",
+    "newOwnerOfferThen": "Sau đó {regular}/năm. Hủy bất cứ lúc nào.",
+    "newOwnerOfferEnds": "Ưu đãi kết thúc vào {date}",
+    "newOwnerOfferCta": "Nhận ưu đãi",
+    "newOwnerOfferFinePrint": "Hôm nay thanh toán {price}. Gia hạn với giá {regular}/năm trừ khi bạn hủy trong Cài đặt > Gói & Mức sử dụng.",
+    "newOwnerOfferLastDayTitle": "Ngày cuối cùng của giá dành cho chủ sở hữu mới",
+    "newOwnerOfferRowMinutesMeta": "Năm đầu tiên của Pro giá {price} đến {date}",
+    "newOwnerOfferLastDayMeta": "Giá {price} cho năm đầu tiên của Pro kết thúc vào {date}"
 }

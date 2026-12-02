@@ -4985,5 +4985,15 @@
     "onDeviceModelLowMemory": "Deze telefoon heeft minder dan 6 GB geheugen en gebruikt daarom Whisper base in plaats van de grotere modellen.",
     "onDeviceModelSwitchTitle": "Spraakmodel wijzigen?",
     "onDeviceModelSwitchMessage": "Het huidige model wordt van deze telefoon verwijderd en {model} ({size}) wordt gedownload.",
-    "onDeviceModelSwitch": "Wijzigen"
+    "onDeviceModelSwitch": "Wijzigen",
+    "newOwnerOfferTitle": "Voordat je gaat",
+    "newOwnerOfferSubtitle": "Krijg je eerste jaar Omi Pro voor een eenmalige prijs voor nieuwe eigenaren.",
+    "newOwnerOfferPeriod": "het eerste jaar",
+    "newOwnerOfferThen": "Daarna {regular}/jaar. Opzeggen kan altijd.",
+    "newOwnerOfferEnds": "Aanbieding eindigt op {date}",
+    "newOwnerOfferCta": "Pak de aanbieding",
+    "newOwnerOfferFinePrint": "Vandaag wordt {price} afgeschreven. Wordt verlengd voor {regular}/jaar, tenzij je opzegt via Instellingen > Abonnement en gebruik.",
+    "newOwnerOfferLastDayTitle": "Laatste dag van je prijs voor nieuwe eigenaren",
+    "newOwnerOfferRowMinutesMeta": "Eerste jaar Pro voor {price} tot {date}",
+    "newOwnerOfferLastDayMeta": "Je aanbieding van {price} voor het eerste jaar Pro eindigt op {date}"
 }
